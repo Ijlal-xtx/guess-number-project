@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&family=Montserrat:wght@500&display=swap');
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #181826 0%, #23253a 80%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.main-container {
+  background: #20223a;
+  border-radius: 22px;
+  box-shadow: 0 4px 36px 2px rgba(40, 50, 100, 0.35),
+              0 0 0 3px #2b2f4d;
+  padding: 2rem;
+  width: 500px;
+  max-width: 97vw;
+  min-width: 320px;
+  text-align: center;
+  position: relative;
+  border: 2.5px solid #393a56;
+}
+
+h1 {
+  font-family: 'Russo One', 'Montserrat', Arial, sans-serif;
+  font-size: 1.3rem;
+  color: #e5e7f7;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 10px #282e5680;
+}
+
+.input-box {
+  font-size: 2.1rem;
+  font-family: 'Russo One', 'Montserrat', Arial, sans-serif;
+  background: #18192c;
+  color: #a0ffdd;
+  border: 2px solid #18f4c1;
+  border-radius: 14px;
+  padding: 7px 20px;
+  width: 54%;
+  margin-bottom: 9px;
+  box-shadow: 0 2px 8px 0 #171e3a36;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  text-align: center;
+  outline: none;
+}
+
+.input-box:focus {
+  border-color: #38ffd6;
+  box-shadow: 0 0 4px #1fffd5;
+}
+
+.btn {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  font-family: 'Russo One', 'Montserrat', Arial, sans-serif;
+  background: linear-gradient(90deg, #16d1ff 0%, #32e3b9 100%);
+  color: #20223a;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 38px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 2px 12px #14b4e047;
+  transition: background 0.2s, transform 0.14s;
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #32e3b9 0%, #16d1ff 100%);
+  color: #111;
+  transform: scale(1.04) translateY(-1px);
+  box-shadow: 0 4px 16px #14b4e08e;
+}
+
+.Previous-Guesses,
+.remaining {
+  display: block;
+  font-size: 1.16rem;
+  margin: 12px 0;
+  padding: 7px 0;
+  border-radius: 7px;
+  font-family: 'Montserrat', Arial, sans-serif;
+  letter-spacing: 1px;
+  background: #23253a;
+  color: #19ebd9;
+  text-shadow: 0 1px 4px #0e0f18;
+}
+
+.Previous-Guesses {
+  color: #ffe56a;
+  background: #23253a;
+}
+
+.remaining {
+  color: #55ffb6;
+  background: #222437;
+}
+
+@media (max-width: 650px) {
+  .main-container {
+    width: 97vw;
+    padding: 14px 4vw;
+  }
+  .input-box {
+    width: 82vw;
+    font-size: 1.2rem;
+  }
+  h1 {
+    font-size: 1rem;
+  }
+}
